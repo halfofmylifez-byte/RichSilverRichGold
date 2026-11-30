@@ -3,90 +3,90 @@
   "source": "hizeiris-intraday-oi",
   "kind": "delta-strikes",
   "_note": "strike ของเส้นเดลตาจาก CME (ผ่านหน้า Hizeiris)",
-  "captured_at": "2026-11-30T23:01:51+07:00",
-  "captured_at_epoch": 1796054511.674,
+  "captured_at": "2026-11-30T23:06:54+07:00",
+  "captured_at_epoch": 1796054814.602,
   "timezone": "Asia/Bangkok",
   "max_age_seconds": 1800,
   "product": "Gold (OG|GC)",
   "contract": "G5MX6",
-  "dte": 0.103206018518518,
+  "dte": 0.099710648148148,
   "future": 3666.3,
   "future_chg": -17.8,
-  "iv_pct": 27.84,
+  "iv_pct": 27.85,
   "deltas": {
-    "5DP": 3627.84,
-    "15DP": 3644.27,
-    "25DP": 3651.88,
-    "35DP": 3656.86,
-    "45DP": 3661.6,
-    "45DC": 3666.4,
-    "35DC": 3671.0,
-    "25DC": 3675.82,
-    "15DC": 3683.05,
-    "5DC": 3697.37
+    "5DP": 3636.63,
+    "15DP": 3652.07,
+    "25DP": 3659.29,
+    "35DP": 3664.06,
+    "45DP": 3668.64,
+    "45DC": 3673.37,
+    "35DC": 3678.02,
+    "25DC": 3683.05,
+    "15DC": 3690.77,
+    "5DC": 3706.36
   },
   "put": [
     {
       "delta": 5,
       "key": "5DP",
-      "strike": 3627.84,
-      "dist": -38.46
+      "strike": 3636.63,
+      "dist": -29.67
     },
     {
       "delta": 15,
       "key": "15DP",
-      "strike": 3644.27,
-      "dist": -22.03
+      "strike": 3652.07,
+      "dist": -14.23
     },
     {
       "delta": 25,
       "key": "25DP",
-      "strike": 3651.88,
-      "dist": -14.42
+      "strike": 3659.29,
+      "dist": -7.01
     },
     {
       "delta": 35,
       "key": "35DP",
-      "strike": 3656.86,
-      "dist": -9.44
+      "strike": 3664.06,
+      "dist": -2.24
     },
     {
       "delta": 45,
       "key": "45DP",
-      "strike": 3661.6,
-      "dist": -4.7
+      "strike": 3668.64,
+      "dist": 2.34
     }
   ],
   "call": [
     {
       "delta": 45,
       "key": "45DC",
-      "strike": 3666.4,
-      "dist": 0.1
+      "strike": 3673.37,
+      "dist": 7.07
     },
     {
       "delta": 35,
       "key": "35DC",
-      "strike": 3671.0,
-      "dist": 4.7
+      "strike": 3678.02,
+      "dist": 11.72
     },
     {
       "delta": 25,
       "key": "25DC",
-      "strike": 3675.82,
-      "dist": 9.52
-    },
-    {
-      "delta": 15,
-      "key": "15DC",
       "strike": 3683.05,
       "dist": 16.75
     },
     {
+      "delta": 15,
+      "key": "15DC",
+      "strike": 3690.77,
+      "dist": 24.47
+    },
+    {
       "delta": 5,
       "key": "5DC",
-      "strike": 3697.37,
-      "dist": 31.07
+      "strike": 3706.36,
+      "dist": 40.06
     }
   ]
 }
