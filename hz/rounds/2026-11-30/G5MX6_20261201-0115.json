@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "source": "hizeiris-intraday-oi",
+  "product": "Gold (OG|GC)",
+  "expiry": "G5MX6",
+  "expiration": "2026-11-30",
+  "underlying": "GCG7",
+  "slot": "2026-12-01T01:15:00+07:00",
+  "slot_epoch_ms": 1796062500000,
+  "captured_at": "2026-12-01T01:16:36+07:00",
+  "captured_at_epoch_ms": 1796062596377,
+  "session_day": "2026-12-01",
+  "round": 265,
+  "rounds_in_timeline": 265,
+  "future": 3668.0,
+  "open": 3684.1,
+  "future_chg_vs_open": -16.1,
+  "atm_vol": 20.37,
+  "dte": 0.009548611111111,
+  "expiry_utc": "2026-11-30T18:30:21Z",
+  "expiry_utc_epoch": 1796063421.4,
+  "sd": {
+    "1": [
+      3664.18,
+      3671.82
+    ],
+    "2": [
+      3660.36,
+      3675.65
+    ],
+    "3": [
+      3656.55,
+      3679.48
+    ]
+  },
+  "deltas": {
+    "5P": 3653.25,
+    "15P": 3657.45,
+    "25P": 3659.67,
+    "35P": 3661.12,
+    "45P": 3662.39,
+    "45C": 3663.69,
+    "35C": 3664.99,
+    "25C": 3666.36,
+    "15C": 3668.21,
+    "5C": 3671.64
+  },
+  "smile_fit": [],
+  "vol_now_fit": [],
+  "totals": {
+    "vol_c": 703,
+    "vol_p": 630,
+    "vol_c_round": 23,
+    "vol_p_round": 9,
+    "oi_c": 208,
+    "oi_p": 155,
+    "oichg_c": 145,
+    "oichg_p": 104,
+    "pcr_vol": 0.8962,
+    "pcr_oi": 0.7452
+  },
+  "strikes": [
+    {"k":3660,"iv":23.59,"iv_now":20.88,"vol_c":78,"vol_p":169,"oi_c":15,"oi_p":8,"oichg_c":12,"oichg_p":7,"eod_c":41,"eod_p":11,"eodchg_c":38,"eodchg_p":10,"vol_c_round":0,"vol_p_round":0},
+    {"k":3665,"iv":23.49,"iv_now":20.37,"vol_c":185,"vol_p":123,"oi_c":90,"oi_p":87,"oichg_c":81,"oichg_p":87,"eod_c":91,"eod_p":87,"eodchg_c":91,"eodchg_p":87,"vol_c_round":2,"vol_p_round":4},
+    {"k":3670,"iv":23.39,"iv_now":20.96,"vol_c":243,"vol_p":126,"oi_c":52,"oi_p":5,"oichg_c":45,"oichg_p":5,"eod_c":87,"eod_p":5,"eodchg_c":77,"eodchg_p":5,"vol_c_round":13,"vol_p_round":2},
+    {"k":3675,"iv":23.3,"iv_now":null,"vol_c":197,"vol_p":212,"oi_c":51,"oi_p":55,"oichg_c":7,"oichg_p":5,"eod_c":32,"eod_p":17,"eodchg_c":-28,"eodchg_p":13,"vol_c_round":8,"vol_p_round":3}
+  ]
+}
