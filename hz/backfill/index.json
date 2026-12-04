@@ -2,7 +2,7 @@
  "schema": 1,
  "kind": "hz-backfill",
  "_note": "ไฟล์บอทของรอบที่ส่งไม่ทันตอนนั้น (ไฟดับ/receiver ดับ) · t = เวลาเก็บจริงของรอบ (ms) · bridge วางเข้า backlog เป็น <kind>_<t>_bf<hash>.txt · ไฟล์ในแต่ละ dir ไม่ถูกแก้ซ้ำ",
- "updated_at": "2026-12-04T22:37:19+07:00",
+ "updated_at": "2026-12-05T00:32:20+07:00",
  "items": [
   {
    "id": "G4WX6_20261125-2205",
@@ -123,6 +123,21 @@
     "meta": "meta.json"
    },
    "added_at": 1796398639830
+  },
+  {
+   "id": "OG1Z6_20261205-0025",
+   "expiry": "OG1Z6",
+   "slot": "2026-12-05T00:25:00+07:00",
+   "slot_epoch_ms": 1796405100000,
+   "t": 1796405196190,
+   "session_day": "2026-12-04",
+   "dir": "hz/backfill/2026-12-04/OG1Z6_20261205-0025",
+   "files": {
+    "vol": "IntradayData.txt",
+    "oi": "OIData.txt",
+    "meta": "meta.json"
+   },
+   "added_at": 1796405540041
   }
  ]
 }
