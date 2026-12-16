@@ -2,53 +2,8 @@
  "schema": 1,
  "kind": "hz-backfill",
  "_note": "ไฟล์บอทของรอบที่ส่งไม่ทันตอนนั้น (ไฟดับ/receiver ดับ) · t = เวลาเก็บจริงของรอบ (ms) · bridge วางเข้า backlog เป็น <kind>_<t>_bf<hash>.txt · ไฟล์ในแต่ละ dir ไม่ถูกแก้ซ้ำ",
- "updated_at": "2026-12-08T08:21:49+07:00",
+ "updated_at": "2026-12-16T22:44:21+07:00",
  "items": [
-  {
-   "id": "G4WX6_20261125-2205",
-   "expiry": "G4WX6",
-   "slot": "2026-11-25T22:05:00+07:00",
-   "slot_epoch_ms": 1795619100000,
-   "t": 1795619214795,
-   "session_day": "2026-11-25",
-   "dir": "hz/backfill/2026-11-25/G4WX6_20261125-2205",
-   "files": {
-    "vol": "IntradayData.txt",
-    "oi": "OIData.txt",
-    "meta": "meta.json"
-   },
-   "added_at": 1795619606273
-  },
-  {
-   "id": "G5MX6_20261130-2325",
-   "expiry": "G5MX6",
-   "slot": "2026-11-30T23:25:00+07:00",
-   "slot_epoch_ms": 1796055900000,
-   "t": 1796055999385,
-   "session_day": "2026-11-30",
-   "dir": "hz/backfill/2026-11-30/G5MX6_20261130-2325",
-   "files": {
-    "vol": "IntradayData.txt",
-    "oi": "OIData.txt",
-    "meta": "meta.json"
-   },
-   "added_at": 1796056351074
-  },
-  {
-   "id": "G1WZ6_20261202-2020",
-   "expiry": "G1WZ6",
-   "slot": "2026-12-02T20:20:00+07:00",
-   "slot_epoch_ms": 1796217600000,
-   "t": 1796217956231,
-   "session_day": "2026-12-02",
-   "dir": "hz/backfill/2026-12-02/G1WZ6_20261202-2020",
-   "files": {
-    "vol": "IntradayData.txt",
-    "oi": "OIData.txt",
-    "meta": "meta.json"
-   },
-   "added_at": 1796218097874
-  },
   {
    "id": "G1WZ6_20261202-2240",
    "expiry": "G1WZ6",
@@ -153,6 +108,21 @@
     "meta": "meta.json"
    },
    "added_at": 1796692909770
+  },
+  {
+   "id": "G3WZ6_20261216-2235",
+   "expiry": "G3WZ6",
+   "slot": "2026-12-16T22:35:00+07:00",
+   "slot_epoch_ms": 1797435300000,
+   "t": 1797435420077,
+   "session_day": "2026-12-16",
+   "dir": "hz/backfill/2026-12-16/G3WZ6_20261216-2235",
+   "files": {
+    "vol": "IntradayData.txt",
+    "oi": "OIData.txt",
+    "meta": "meta.json"
+   },
+   "added_at": 1797435861097
   }
  ]
 }
