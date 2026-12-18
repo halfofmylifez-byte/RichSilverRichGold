@@ -1,0 +1,99 @@
+{
+  "schema": 1,
+  "source": "hizeiris-intraday-oi",
+  "product": "Gold (OG|GC)",
+  "expiry": "OG3Z6",
+  "expiration": "2026-12-18",
+  "underlying": "GCG7",
+  "slot": "2026-12-18T23:30:00+07:00",
+  "slot_epoch_ms": 1797611400000,
+  "captured_at": "2026-12-18T23:32:01+07:00",
+  "captured_at_epoch_ms": 1797611521752,
+  "session_day": "2026-12-18",
+  "round": 183,
+  "rounds_in_timeline": 183,
+  "future": 3663.7,
+  "open": 3717.5,
+  "future_chg_vs_open": -53.8,
+  "atm_vol": 19.82,
+  "dte": 0.082314814814814,
+  "expiry_utc": "2026-12-18T18:30:33Z",
+  "expiry_utc_epoch": 1797618633.8,
+  "sd": {
+    "1": [
+      3652.79,
+      3674.61
+    ],
+    "2": [
+      3641.93,
+      3685.56
+    ],
+    "3": [
+      3631.11,
+      3696.55
+    ]
+  },
+  "deltas": {
+    "5P": 3640.7,
+    "15P": 3652.6,
+    "25P": 3657.59,
+    "35P": 3660.58,
+    "45P": 3663.57,
+    "45C": 3666.78,
+    "35C": 3669.84,
+    "25C": 3673.02,
+    "15C": 3678.46,
+    "5C": 3691.57
+  },
+  "smile_fit": [
+    3665,
+    60,
+    -0.012954,
+    0.102684,
+    1.602846,
+    -5.013035,
+    37.888651,
+    3635,
+    3695,
+    0
+  ],
+  "vol_now_fit": [
+    3665,
+    60,
+    -26.798766,
+    -7.651678,
+    45.873721,
+    2.186863,
+    19.824072,
+    3635,
+    3695,
+    0
+  ],
+  "totals": {
+    "vol_c": 1596,
+    "vol_p": 3282,
+    "vol_c_round": 125,
+    "vol_p_round": 608,
+    "oi_c": 340,
+    "oi_p": 1358,
+    "oichg_c": 7,
+    "oichg_p": 492,
+    "pcr_vol": 2.0564,
+    "pcr_oi": 3.9941
+  },
+  "strikes": [
+    {"k":3635,"iv":40.78,"iv_now":29.48,"vol_c":0,"vol_p":126,"oi_c":7,"oi_p":33,"oichg_c":0,"oichg_p":8,"eod_c":0,"eod_p":34,"eodchg_c":-11,"eodchg_p":-2,"vol_c_round":0,"vol_p_round":0},
+    {"k":3640,"iv":40.25,"iv_now":26.62,"vol_c":4,"vol_p":179,"oi_c":8,"oi_p":78,"oichg_c":-8,"oichg_p":19,"eod_c":11,"eod_p":52,"eodchg_c":-5,"eodchg_p":27,"vol_c_round":0,"vol_p_round":0},
+    {"k":3645,"iv":39.73,"iv_now":24.14,"vol_c":12,"vol_p":186,"oi_c":2,"oi_p":89,"oichg_c":0,"oichg_p":78,"eod_c":0,"eod_p":128,"eodchg_c":-4,"eodchg_p":115,"vol_c_round":0,"vol_p_round":1},
+    {"k":3650,"iv":39.24,"iv_now":22.16,"vol_c":244,"vol_p":457,"oi_c":118,"oi_p":480,"oichg_c":-9,"oichg_p":130,"eod_c":30,"eod_p":1144,"eodchg_c":-86,"eodchg_p":882,"vol_c_round":1,"vol_p_round":5},
+    {"k":3655,"iv":38.77,"iv_now":20.75,"vol_c":186,"vol_p":313,"oi_c":14,"oi_p":38,"oichg_c":0,"oichg_p":24,"eod_c":0,"eod_p":75,"eodchg_c":-15,"eodchg_p":61,"vol_c_round":2,"vol_p_round":6},
+    {"k":3660,"iv":38.32,"iv_now":19.96,"vol_c":166,"vol_p":445,"oi_c":16,"oi_p":50,"oichg_c":1,"oichg_p":38,"eod_c":1,"eod_p":208,"eodchg_c":-23,"eodchg_p":197,"vol_c_round":3,"vol_p_round":8},
+    {"k":3665,"iv":37.89,"iv_now":19.82,"vol_c":63,"vol_p":66,"oi_c":28,"oi_p":38,"oichg_c":0,"oichg_p":25,"eod_c":0,"eod_p":105,"eodchg_c":-40,"eodchg_p":98,"vol_c_round":7,"vol_p_round":0},
+    {"k":3670,"iv":37.48,"iv_now":20.32,"vol_c":147,"vol_p":579,"oi_c":4,"oi_p":84,"oichg_c":1,"oichg_p":17,"eod_c":1,"eod_p":118,"eodchg_c":-3,"eodchg_p":100,"vol_c_round":1,"vol_p_round":0},
+    {"k":3675,"iv":37.1,"iv_now":21.41,"vol_c":286,"vol_p":95,"oi_c":34,"oi_p":252,"oichg_c":0,"oichg_p":13,"eod_c":1,"eod_p":266,"eodchg_c":-25,"eodchg_p":251,"vol_c_round":0,"vol_p_round":0},
+    {"k":3680,"iv":36.74,"iv_now":23.01,"vol_c":275,"vol_p":98,"oi_c":26,"oi_p":36,"oichg_c":0,"oichg_p":27,"eod_c":1,"eod_p":91,"eodchg_c":-32,"eodchg_p":81,"vol_c_round":9,"vol_p_round":0},
+    {"k":3685,"iv":36.4,"iv_now":25.04,"vol_c":57,"vol_p":59,"oi_c":31,"oi_p":51,"oichg_c":10,"oichg_p":32,"eod_c":45,"eod_p":86,"eodchg_c":8,"eodchg_p":82,"vol_c_round":2,"vol_p_round":0},
+    {"k":3690,"iv":36.09,"iv_now":27.34,"vol_c":62,"vol_p":91,"oi_c":15,"oi_p":65,"oichg_c":5,"oichg_p":32,"eod_c":50,"eod_p":86,"eodchg_c":37,"eodchg_p":56,"vol_c_round":6,"vol_p_round":0},
+    {"k":3695,"iv":35.79,"iv_now":29.75,"vol_c":94,"vol_p":588,"oi_c":37,"oi_p":64,"oichg_c":7,"oichg_p":49,"eod_c":95,"eod_p":90,"eodchg_c":47,"eodchg_p":86,"vol_c_round":94,"vol_p_round":588}
+  ]
+}
