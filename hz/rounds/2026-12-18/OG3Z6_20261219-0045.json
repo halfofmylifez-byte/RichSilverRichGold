@@ -1,0 +1,93 @@
+{
+  "schema": 1,
+  "source": "hizeiris-intraday-oi",
+  "product": "Gold (OG|GC)",
+  "expiry": "OG3Z6",
+  "expiration": "2026-12-18",
+  "underlying": "GCG7",
+  "slot": "2026-12-19T00:45:00+07:00",
+  "slot_epoch_ms": 1797615900000,
+  "captured_at": "2026-12-19T00:46:47+07:00",
+  "captured_at_epoch_ms": 1797616007625,
+  "session_day": "2026-12-18",
+  "round": 196,
+  "rounds_in_timeline": 196,
+  "future": 3666.5,
+  "open": 3717.5,
+  "future_chg_vs_open": -51.0,
+  "atm_vol": 17.8,
+  "dte": 0.030254629629629,
+  "expiry_utc": "2026-12-18T18:30:21Z",
+  "expiry_utc_epoch": 1797618621.6,
+  "sd": {
+    "1": [
+      3660.56,
+      3672.44
+    ],
+    "2": [
+      3654.63,
+      3678.4
+    ],
+    "3": [
+      3648.71,
+      3684.37
+    ]
+  },
+  "deltas": {
+    "5P": 3654.21,
+    "15P": 3661.03,
+    "25P": 3664.22,
+    "35P": 3665.95,
+    "45P": 3667.63,
+    "45C": 3669.59,
+    "35C": 3671.44,
+    "25C": 3673.0,
+    "15C": 3675.93,
+    "5C": 3685.98
+  },
+  "smile_fit": [
+    3665,
+    30,
+    -0.00081,
+    0.012836,
+    0.400712,
+    -2.506517,
+    37.888651,
+    3650,
+    3680,
+    0
+  ],
+  "vol_now_fit": [
+    3665,
+    30,
+    6.071998,
+    14.234165,
+    24.174909,
+    -8.454988,
+    18.469009,
+    3650,
+    3680,
+    0
+  ],
+  "totals": {
+    "vol_c": 1650,
+    "vol_p": 2154,
+    "vol_c_round": 5,
+    "vol_p_round": 1,
+    "oi_c": 240,
+    "oi_p": 978,
+    "oichg_c": -7,
+    "oichg_p": 274,
+    "pcr_vol": 1.3055,
+    "pcr_oi": 4.075
+  },
+  "strikes": [
+    {"k":3650,"iv":39.24,"iv_now":27.34,"vol_c":274,"vol_p":469,"oi_c":118,"oi_p":480,"oichg_c":-9,"oichg_p":130,"eod_c":30,"eod_p":1144,"eodchg_c":-86,"eodchg_p":882,"vol_c_round":0,"vol_p_round":0},
+    {"k":3655,"iv":38.77,"iv_now":23.52,"vol_c":193,"vol_p":324,"oi_c":14,"oi_p":38,"oichg_c":0,"oichg_p":24,"eod_c":0,"eod_p":75,"eodchg_c":-15,"eodchg_p":61,"vol_c_round":0,"vol_p_round":0},
+    {"k":3660,"iv":38.32,"iv_now":20.49,"vol_c":202,"vol_p":476,"oi_c":16,"oi_p":50,"oichg_c":1,"oichg_p":38,"eod_c":1,"eod_p":208,"eodchg_c":-23,"eodchg_p":197,"vol_c_round":1,"vol_p_round":1},
+    {"k":3665,"iv":37.89,"iv_now":18.47,"vol_c":83,"vol_p":94,"oi_c":28,"oi_p":38,"oichg_c":0,"oichg_p":25,"eod_c":0,"eod_p":105,"eodchg_c":-40,"eodchg_p":98,"vol_c_round":1,"vol_p_round":0},
+    {"k":3670,"iv":37.48,"iv_now":17.8,"vol_c":205,"vol_p":598,"oi_c":4,"oi_p":84,"oichg_c":1,"oichg_p":17,"eod_c":1,"eod_p":118,"eodchg_c":-3,"eodchg_p":100,"vol_c_round":3,"vol_p_round":0},
+    {"k":3675,"iv":37.1,"iv_now":18.94,"vol_c":365,"vol_p":95,"oi_c":34,"oi_p":252,"oichg_c":0,"oichg_p":13,"eod_c":1,"eod_p":266,"eodchg_c":-25,"eodchg_p":251,"vol_c_round":0,"vol_p_round":0},
+    {"k":3680,"iv":36.74,"iv_now":22.44,"vol_c":328,"vol_p":98,"oi_c":26,"oi_p":36,"oichg_c":0,"oichg_p":27,"eod_c":1,"eod_p":91,"eodchg_c":-32,"eodchg_p":81,"vol_c_round":0,"vol_p_round":0}
+  ]
+}
