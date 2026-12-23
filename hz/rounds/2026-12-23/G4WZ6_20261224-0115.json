@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "source": "hizeiris-intraday-oi",
+  "product": "Gold (OG|GC)",
+  "expiry": "G4WZ6",
+  "expiration": "2026-12-23",
+  "underlying": "GCG7",
+  "slot": "2026-12-24T01:15:00+07:00",
+  "slot_epoch_ms": 1798049700000,
+  "captured_at": "2026-12-24T01:16:31+07:00",
+  "captured_at_epoch_ms": 1798049791021,
+  "session_day": "2026-12-24",
+  "round": 199,
+  "rounds_in_timeline": 199,
+  "future": 3619.4,
+  "open": 3616.1,
+  "future_chg_vs_open": 3.3,
+  "atm_vol": 21.56,
+  "dte": 0.009606481481481,
+  "expiry_utc": "2026-12-23T18:30:21Z",
+  "expiry_utc_epoch": 1798050621.0,
+  "sd": {
+    "1": [
+      3615.4,
+      3623.4
+    ],
+    "2": [
+      3611.4,
+      3627.41
+    ],
+    "3": [
+      3607.41,
+      3631.43
+    ]
+  },
+  "deltas": {
+    "5P": 3608.32,
+    "15P": 3612.24,
+    "25P": 3614.78,
+    "35P": 3616.41,
+    "45P": 3617.8,
+    "45C": 3619.24,
+    "35C": 3620.65,
+    "25C": 3621.96,
+    "15C": 3623.99,
+    "5C": 3629.82
+  },
+  "smile_fit": [],
+  "vol_now_fit": [],
+  "totals": {
+    "vol_c": 1157,
+    "vol_p": 850,
+    "vol_c_round": 34,
+    "vol_p_round": 29,
+    "oi_c": 173,
+    "oi_p": 113,
+    "oichg_c": 167,
+    "oichg_p": 52,
+    "pcr_vol": 0.7347,
+    "pcr_oi": 0.6532
+  },
+  "strikes": [
+    {"k":3610,"iv":29.07,"iv_now":26.2,"vol_c":235,"vol_p":546,"oi_c":20,"oi_p":41,"oichg_c":20,"oichg_p":36,"eod_c":38,"eod_p":59,"eodchg_c":38,"eodchg_p":52,"vol_c_round":1,"vol_p_round":3},
+    {"k":3615,"iv":29.01,"iv_now":23.76,"vol_c":164,"vol_p":79,"oi_c":60,"oi_p":8,"oichg_c":60,"oichg_p":2,"eod_c":76,"eod_p":5,"eodchg_c":76,"eodchg_p":-5,"vol_c_round":0,"vol_p_round":5},
+    {"k":3620,"iv":28.99,"iv_now":21.56,"vol_c":451,"vol_p":204,"oi_c":31,"oi_p":18,"oichg_c":31,"oichg_p":5,"eod_c":55,"eod_p":10,"eodchg_c":55,"eodchg_p":-4,"vol_c_round":0,"vol_p_round":18},
+    {"k":3625,"iv":29.01,"iv_now":22.87,"vol_c":124,"vol_p":15,"oi_c":26,"oi_p":36,"oichg_c":24,"oichg_p":5,"eod_c":68,"eod_p":8,"eodchg_c":68,"eodchg_p":-11,"vol_c_round":28,"vol_p_round":3},
+    {"k":3630,"iv":29.06,"iv_now":28.98,"vol_c":183,"vol_p":6,"oi_c":36,"oi_p":10,"oichg_c":32,"oichg_p":4,"eod_c":50,"eod_p":8,"eodchg_c":47,"eodchg_p":4,"vol_c_round":5,"vol_p_round":0}
+  ]
+}
