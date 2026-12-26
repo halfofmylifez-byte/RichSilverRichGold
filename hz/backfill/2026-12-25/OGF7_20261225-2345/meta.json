@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "source": "hizeiris-intraday-oi",
+  "generated_at": "2026-12-25T23:47:30+07:00",
+  "generated_at_utc": "2026-12-25T16:47:30Z",
+  "generated_at_epoch": 1798217250.04,
+  "timezone": "Asia/Bangkok",
+  "session_day": "2026-12-25",
+  "session_roll_hour": 1.0,
+  "session_day_rule": "ขึ้นวันใหม่ 1:00 Asia/Bangkok — ต้องตรงกับ dayKey() ใน board_v11.html",
+  "slot": "2026-12-25T23:45:00+07:00",
+  "front": {
+    "option_contract": "OGF7",
+    "option_code_from": "hizeiris",
+    "dte": 3.0718,
+    "expiry_date": "2026-12-28",
+    "expiry_date_from": "hizeiris_expiration",
+    "expiry_utc": "2026-12-28T18:30:50Z",
+    "expiry_utc_epoch": 1798482650.0,
+    "expiry_utc_from": "solved_from_dte",
+    "seconds_to_expiry": 265400.0,
+    "expired": false,
+    "underlying": {
+      "product": "Gold (OG|GC)",
+      "future_root": "GC",
+      "price": 3646.7,
+      "price_chg": null,
+      "price_chg_basis": "day_open",
+      "symbol": "GCG7",
+      "symbol_from": "hizeiris_underlying",
+      "symbol_variants": [
+        "GCG7",
+        "GCG27",
+        "GCG2027"
+      ],
+      "future_month": "Feb 2027"
+    }
+  },
+  "next": {
+    "option_contract": "G5TZ6",
+    "option_code_from": "hizeiris",
+    "dte": 4.0718,
+    "expiry_date": "2026-12-29",
+    "expiry_date_from": "hizeiris_expiration",
+    "expiry_utc": "2026-12-29T18:30:50Z",
+    "expiry_utc_epoch": 1798569050.0,
+    "expiry_utc_from": "solved_from_dte",
+    "seconds_to_expiry": 351800.0,
+    "expired": false,
+    "underlying": {
+      "product": "Gold (OG|GC)",
+      "future_root": "GC",
+      "price": 3646.7,
+      "price_chg": null,
+      "price_chg_basis": "day_open",
+      "symbol": "GCG7",
+      "symbol_from": "hizeiris_underlying",
+      "symbol_variants": [
+        "GCG7",
+        "GCG27",
+        "GCG2027"
+      ],
+      "future_month": "Feb 2027"
+    }
+  },
+  "mt5_hint": {
+    "match_by": "price",
+    "_วิธีใช้": "เลือก symbol ฟิวเจอร์สที่ราคาใกล้ front.underlying.price ที่สุด · ห่างเกิน max_abs_diff = อย่าเพิ่งยิง",
+    "candidates": [
+      "GCG7",
+      "GCG27",
+      "GCG2027"
+    ],
+    "max_abs_diff": 25.0
+  }
+}
